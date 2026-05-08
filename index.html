@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- WORLD-CLASS SEO DOMINANCE -->
+    <title>Valley Bloom Hotel | Luxury Boutique Estate & Spa Kyanja, Kampala</title>
+    <meta name="description" content="Official Site. Experience 4-star luxury at Valley Bloom (Velvet Broom) Hotel. Featuring a signature Spa, Elite Gym, and Artisan Dining. Book direct for the best rates in Kampala.">
+    <meta name="keywords" content="Valley Bloom Hotel, Velvet Broom Hotel, Hotels in Kyanja, Luxury Kampala Hotels, Spa Kyanja, Best Pizza Kampala, Lazarus Taiso">
+    <meta name="author" content="Lazarus Taiso">
+    
+    <!-- SCHEMA.ORG RICH SNIPPETS (Google Ranking Gold) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Hotel",
+      "name": "Valley Bloom Hotel",
+      "alternateName": "Velvet Broom Hotel",
+      "starRating": { "@type": "Rating", "ratingValue": "4" },
+      "priceRange": "$36-$187",
+      "address": { "@type": "PostalAddress", "streetAddress": "Kisaasi-Kyanja Road", "addressLocality": "Kampala", "addressCountry": "UG" },
+      "telephone": "+256787543387",
+      "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb"
+    }
+    </script>
+
+    <!-- PREMIUM ASSETS -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@200;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <style>
+        :root {
+            --gold: #B4975A;
+            --midnight: #0A1128;
+            --white: #FFFFFF;
+            --cream: #FAF9F6;
+            --text: #333;
+            --transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Montserrat', sans-serif; background: var(--cream); color: var(--text); overflow-x: hidden; line-height: 1.7; }
+        h1, h2, h3, .serif { font-family: 'Cinzel', serif; letter-spacing: 3px; }
+
+        /* --- NAVIGATION --- */
+        nav {
+            position: fixed; top: 0; width: 100%; padding: 25px 8%;
+            display: flex; justify-content: space-between; align-items: center;
+            z-index: 2000; transition: var(--transition);
+        }
+        nav.scrolled { background: var(--white); padding: 15px 8%; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .logo { font-size: 1.6rem; color: var(--gold); font-weight: 700; text-decoration: none; border: 2px solid var(--gold); padding: 5px 15px; }
+        .nav-links a { text-decoration: none; color: var(--white); margin-left: 25px; font-size: 0.7rem; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; transition: 0.3s; }
+        nav.scrolled .nav-links a { color: var(--midnight); }
+
+        /* --- HERO: PARALLAX IMPACT --- */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover; background-position: center; background-attachment: fixed;
+            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: white;
+        }
+        .hero h1 { font-size: clamp(2.5rem, 8vw, 5.5rem); margin-bottom: 10px; font-weight: 400; }
+        .hero p { font-size: 1rem; letter-spacing: 6px; text-transform: uppercase; margin-bottom: 40px; }
+
+        /* --- THE IMPERIAL BOOKING BAR --- */
+        .booking-bar {
+            width: 90%; max-width: 1200px; background: var(--white);
+            padding: 30px; margin-top: -60px; z-index: 100; position: relative;
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.1); border-radius: 4px;
+        }
+        .b-field label { display: block; font-size: 0.65rem; color: var(--gold); font-weight: 700; margin-bottom: 10px; letter-spacing: 1px; }
+        .b-field input, .b-field select { width: 100%; border: none; border-bottom: 1px solid #ddd; padding: 10px 0; font-family: inherit; font-size: 0.9rem; }
+        .btn-reserve { background: var(--gold); color: white; border: none; padding: 15px; font-weight: bold; cursor: pointer; text-transform: uppercase; transition: 0.4s; text-decoration: none; display: flex; align-items: center; justify-content: center; }
+        .btn-reserve:hover { background: var(--midnight); transform: translateY(-3px); }
+
+        /* --- ELEGANT ICON AMENITIES --- */
+        .section { padding: 120px 10%; text-align: center; }
+        .tagline { color: var(--gold); letter-spacing: 5px; font-size: 0.8rem; font-weight: 600; margin-bottom: 15px; display: block; }
+        .icon-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; margin-top: 60px; }
+        .icon-circle {
+            width: 85px; height: 85px; border: 1px solid var(--gold); border-radius: 50%;
+            display: flex; align-items: center; justify-content: center; margin: 0 auto 20px;
+            font-size: 1.8rem; color: var(--gold); transition: var(--transition);
+        }
+        .icon-item:hover .icon-circle { background: var(--gold); color: white; box-shadow: 0 10px 20px rgba(180, 151, 90, 0.3); transform: translateY(-5px); }
+
+        /* --- ACCOMMODATIONS --- */
+        .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 50px; }
+        .price-card { background: white; padding: 50px 30px; border: 1px solid #eee; transition: 0.4s; position: relative; }
+        .price-card:hover { border-color: var(--gold); transform: translateY(-10px); }
+        .price-card h3 { color: var(--gold); margin-bottom: 20px; }
+        .price-amount { font-size: 3rem; font-weight: 200; margin-bottom: 10px; }
+        .price-ugx { color: #888; font-size: 0.8rem; margin-bottom: 30px; }
+
+        /* --- 12+ VISUAL MOSAIC GALLERY --- */
+        .gallery-mosaic { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); grid-auto-rows: 300px; gap: 15px; padding: 0 5% 100px; }
+        .gallery-item { overflow: hidden; border-radius: 2px; }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: 1s; filter: brightness(0.9); cursor: pointer; }
+        .gallery-item:hover img { transform: scale(1.1); filter: brightness(1.1); }
+
+        /* --- IMPERIAL FOOTER --- */
+        footer { background: var(--midnight); color: white; padding: 100px 10% 40px; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1.5fr 1.5fr; gap: 60px; }
+        .footer-col h4 { font-family: 'Cinzel', serif; color: var(--gold); margin-bottom: 30px; letter-spacing: 2px; font-size: 1.1rem; }
+        .footer-col p, .footer-col a { color: #888; text-decoration: none; font-size: 0.9rem; margin-bottom: 15px; display: block; line-height: 1.6; }
+        .footer-col a:hover { color: var(--gold); }
+        
+        .social-links { display: flex; flex-wrap: wrap; gap: 15px; margin-top: 20px; }
+        .social-box { 
+            width: 45px; height: 45px; border: 1px solid rgba(255,255,255,0.1); 
+            display: flex; align-items: center; justify-content: center; 
+            color: white; border-radius: 50%; font-size: 1.2rem; transition: 0.4s;
+        }
+        .social-box:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-5px); }
+
+        /* --- FLOATING ELEMENTS --- */
+        .wa-float { position: fixed; bottom: 40px; right: 40px; background: #25D366; width: 65px; height: 65px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; color: white; z-index: 3000; box-shadow: 0 10px 30px rgba(0,0,0,0.2); text-decoration: none; }
+
+        @media (max-width: 992px) {
+            .footer-grid { grid-template-columns: 1fr; text-align: center; }
+            .social-links { justify-content: center; }
+            .hero h1 { font-size: 2.5rem; }
+            .nav-links { display: none; }
+            .booking-bar { width: 95%; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav id="navbar">
+        <a href="#" class="logo">VALLEY BLOOM</a>
+        <div class="nav-links">
+            <a href="#about">Legacy</a>
+            <a href="#rooms">Residences</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#booking" style="border: 1px solid var(--gold); padding: 5px 15px;">Reserve</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <p data-aos="fade-up">A Sanctuary of Sophistication</p>
+        <h1 data-aos="fade-up" data-aos-delay="200">Valley Bloom Hotel</h1>
+        
+        <!-- BOOKING ENGINE: NAME, PHONE, ROOM, TIME -->
+        <div class="booking-bar" data-aos="zoom-in" data-aos-delay="400">
+            <div class="b-field">
+                <label>GUEST NAME</label>
+                <input type="text" id="bk_name" placeholder="Full Name">
+            </div>
+            <div class="b-field">
+                <label>PHONE / WHATSAPP</label>
+                <input type="tel" id="bk_phone" placeholder="+256 787...">
+            </div>
+            <div class="b-field">
+                <label>ACCOMMODATION</label>
+                <select id="bk_room">
+                    <option value="Standard ($36)">Standard Residence ($36)</option>
+                    <option value="Executive ($68)">Executive Suite ($68)</option>
+                    <option value="Cottage ($187)">Presidential Cottage ($187)</option>
+                </select>
+            </div>
+            <div class="b-field">
+                <label>ARRIVAL TIME</label>
+                <input type="datetime-local" id="bk_time">
+            </div>
+            <a href="javascript:void(0)" onclick="masterBook()" class="btn-reserve">CHECK AVAILABILITY</a>
+        </div>
+    </header>
+
+    <section class="section" id="about">
+        <span class="tagline">SINCE INCEPTION</span>
+        <h2>The Velvet Legacy Reimagined</h2>
+        <p style="max-width: 800px; margin: 30px auto; color: #666;">Formerly known as Velvet Broom, Valley Bloom Hotel stands as the pinnacle of boutique hospitality in Kyanja, Kampala. We offer a curated experience for the discerning traveler—where world-class wellness meets culinary artistry.</p>
+        
+        <!-- ELEGANT ICON AMENITIES -->
+        <div class="icon-grid">
+            <div class="icon-item" data-aos="fade-up">
+                <div class="icon-circle"><i class="fas fa-spa"></i></div>
+                <h4 class="serif">The Spa</h4>
+                <p style="font-size: 0.7rem; color: #888; margin-top: 10px;">STEAM & SAUNA SANCTUARY</p>
+            </div>
+            <div class="icon-item" data-aos="fade-up" data-aos-delay="100">
+                <div class="icon-circle"><i class="fas fa-dumbbell"></i></div>
+                <h4 class="serif">Fitness</h4>
+                <p style="font-size: 0.7rem; color: #888; margin-top: 10px;">ELITE HEALTH CLUB</p>
+            </div>
+            <div class="icon-item" data-aos="fade-up" data-aos-delay="200">
+                <div class="icon-circle"><i class="fas fa-pizza-slice"></i></div>
+                <h4 class="serif">Dining</h4>
+                <h4 style="font-size: 0.7rem; color: #888; margin-top: 10px;">ARTISAN PIZZA & CUISINE</h4>
+            </div>
+            <div class="icon-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="icon-circle"><i class="fas fa-shuttle-van"></i></div>
+                <h4 class="serif">Transport</h4>
+                <p style="font-size: 0.7rem; color: #888; margin-top: 10px;">AIRPORT SHUTTLE SERVICE</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACCOMMODATIONS WITH PRICES -->
+    <section class="section" id="rooms" style="background: var(--white);">
+        <span class="tagline">PRICING & RESIDENCES</span>
+        <h2>Exquisite Stays</h2>
+        <div class="pricing-grid">
+            <div class="price-card" data-aos="flip-left">
+                <h3 class="serif">Standard Room</h3>
+                <div class="price-amount">$36</div>
+                <div class="price-ugx">~ UGX 135,000 / Night</div>
+                <p style="font-size: 0.85rem; color: #666;">Double Bed • Balcony • High-speed Wi-Fi</p>
+            </div>
+            <div class="price-card" data-aos="flip-left" data-aos-delay="100" style="background: var(--midnight); color: white;">
+                <h3 class="serif" style="color: var(--gold);">Executive Suite</h3>
+                <div class="price-amount">$68</div>
+                <div class="price-ugx" style="color: #666;">~ UGX 255,000 / Night</div>
+                <p style="font-size: 0.85rem; color: #ccc;">King Bed • Hill View • Inclusive Spa Access</p>
+            </div>
+            <div class="price-card" data-aos="flip-left" data-aos-delay="200">
+                <h3 class="serif">Presidential Cottage</h3>
+                <div class="price-amount">$187</div>
+                <div class="price-ugx">~ UGX 700,000 / Night</div>
+                <p style="font-size: 0.85rem; color: #666;">Ultimate Privacy • Full Kitchen • VIP Service</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- THE 12+ IMAGE MOSAIC GALLERY -->
+    <h2 style="text-align: center; margin-bottom: 40px;">The Visual Journey</h2>
+    <div class="gallery-mosaic" id="gallery">
+        <div class="gallery-item" data-aos="fade-up"><img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&w=600&q=80"></div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="50"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&w=600&q=80"></div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="100"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&w=600&q=80"></div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="150"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&w=600&q=80"></div>
+        <div class="gallery-item" data-aos="fade-up"><img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&w=600&q=80"></div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="50"><img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&w=600&q=80"></div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="100"><img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&w=600&q=80"></div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="150"><img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&w=600&q=80"></div>
+        <div class="gallery-item" data-aos="fade-up"><img src="https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&w=600&q=80"></div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="50"><img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&w=600&q=80"></div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="100"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&w=600&q=80"></div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="150"><img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&w=600&q=80"></div>
+    </div>
+
+    <!-- BOOKING & CONTACT -->
+    <section class="section" id="booking" style="background: white;">
+        <div style="max-width: 600px; margin: 0 auto; background: var(--cream); padding: 50px; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+            <h3 class="serif" style="margin-bottom: 20px;">Email Concierge</h3>
+            <form action="https://formsubmit.co/lazarustaiso7@gmail.com" method="POST">
+                <input type="hidden" name="_subject" value="New Direct Booking from Website!">
+                <input type="text" name="name" placeholder="Full Name" required style="width:100%; padding: 15px; margin-bottom: 10px;">
+                <input type="tel" name="phone" placeholder="Phone Number" required style="width:100%; padding: 15px; margin-bottom: 10px;">
+                <select name="room_type" style="width:100%; padding: 15px; margin-bottom: 10px;">
+                    <option>Standard ($36)</option>
+                    <option>Executive ($68)</option>
+                    <option>Presidential ($187)</option>
+                </select>
+                <input type="text" name="arrival" placeholder="Expected Arrival Time" required style="width:100%; padding: 15px; margin-bottom: 20px;">
+                <button type="submit" class="btn-reserve" style="width:100%;">Finalize Reservation via Email</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- MEGA FOOTER WITH TIKTOK & ALL SOCIALS -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4 style="color:white; border-bottom: 1px solid var(--gold); display:inline-block;">VALLEY BLOOM</h4>
+                <p>Kisaasi-Kyanja Road, Kampala. The Premier Boutique Estate of Kyanja. Managed by Lazarus Taiso.</p>
+                <p>+256 787 543 387</p>
+                <p>lazarustaiso7@gmail.com</p>
+            </div>
+            <div class="footer-col">
+                <h4>Discovery</h4>
+                <a href="#about">The Legacy</a>
+                <a href="#rooms">The Residences</a>
+                <a href="#gallery">Visual Collection</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Guest Guidelines</a>
+                <a href="#">Careers</a>
+            </div>
+            <div class="footer-col">
+                <h4>Follow Our Story</h4>
+                <p>Connect with our digital channels for wellness tips and exclusive offers.</p>
+                <div class="social-links">
+                    <!-- TikTok Highlight -->
+                    <a href="https://www.tiktok.com/@valleybloomhotel" class="social-box" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://www.instagram.com/valleybloomhotel" class="social-box" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/valleybloomhotel" class="social-box" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://twitter.com/valleybloomhotel" class="social-box" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="https://linkedin.com/company/valleybloomhotel" class="social-box" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://youtube.com/@valleybloomhotel" class="social-box" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 60px; color: #444; font-size: 0.7rem; letter-spacing: 3px;">
+            &copy; 2024 VALLEY BLOOM (VELVET BROOM) HOTEL • WORLD-CLASS HOSPITALITY
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLOATING BUTTON -->
+    <a href="https://wa.me/256787543387" class="wa-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- SCRIPTS -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        // Navbar Interaction
+        window.onscroll = function() {
+            const nav = document.getElementById('navbar');
+            if (window.pageYOffset > 100) { nav.classList.add("scrolled"); } 
+            else { nav.classList.remove("scrolled"); }
+        };
+
+        // Master Booking Redirect to WhatsApp
+        function masterBook() {
+            const name = document.getElementById('bk_name').value;
+            const phone = document.getElementById('bk_phone').value;
+            const room = document.getElementById('bk_room').value;
+            const time = document.getElementById('bk_time').value;
+
+            if(!name || !phone || !time) {
+                alert("Lazarus Taiso here! Please ensure you provide your Name, Phone, and Arrival time before booking.");
+                return;
+            }
+
+            const formattedTime = time.replace("T", " at ");
+            const message = `*VALLEY BLOOM IMPERIAL BOOKING*%0A----------------------------%0A*Guest Name:* ${name}%0A*WhatsApp:* ${phone}%0A*Accommodation:* ${room}%0A*Expected Arrival:* ${formattedTime}%0A----------------------------%0APlease confirm our reservation.`;
+            
+            window.open(`https://wa.me/256787543387?text=${message}`, '_blank');
+        }
+    </script>
+</body>
+  </html>
